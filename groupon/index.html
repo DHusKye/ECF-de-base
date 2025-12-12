@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Groupon</title>
+</head>
+
+<body>
+                                <!-- Nav barre -->
+    <header class="header">
+        <nav class="nav">
+            <div class="d-flex bar-1">
+                <div><p>Télécharger l'appli Groupon</p></div>
+                <div><p>Ma Liste de Favoris</p></div>
+                <div><p>Vendre Sur Groupon</p></div>
+                <div><p>Aide</p></div>
+                <div><p>S'inscrire</p></div>
+            </div>
+
+            <div class="d-flex bar-2">
+                <div class="logo">
+                    <a href="" class="nom-logo" >GROUPON </a>
+                </div>
+                <div>
+                    <button class="btn" id="btn-categorie">
+                        <p>Catégorie <span class="fleche-bas">⤵ </span></p>
+                    </button>
+                </div>
+                <div>
+                    <button class="btn" id="btn-categorie-2">
+                        <p>Catégorie <span class="fleche-bas">⤵ </span></p>
+                    </button>
+                </div>
+
+                <div class=" hidden categorie " id="categorie-all">
+
+                    <div class="aside-gauche-categorie">
+                        <div>
+                            <a href=""> <h3>Cadeaux </h3> </a>
+                        </div>
+                        <div>
+                            <h3>A Proximité</h3>
+                        </div>
+                        <div>
+                            <h3>Shopping</h3>
+                        </div>
+                        <div>
+                            <h3>Hôtels & Voyages</h3>
+                        </div>
+                        <div>
+                            <h3>Code Promo</h3>
+                        </div>
+                        <div>
+                            <h3>Billeterie</h3>
+                        </div>
+                        <div>
+                            <h3>National</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="aside-centre-categorie">
+                        <div class="titre-cadeaux">
+                            <h2>Cadeaux</h2>
+                        </div>
+                        <div class="d-flex">
+                            <div class="registre-cadeaux">
+                                <div class="destinataire">
+                                    <h3>Par destinataire</h3>
+                                    <h4>Pour Lui</h4>
+                                    <h4>Pour elle </h4>
+                                    <h4>Pour les Enfants</h4>
+                                    <h4>Pour les Couples</h4>
+                                    <h4>Pour les animaux de compagnie</h4>
+                                </div>
+                                <div class="interet">
+                                    <h3>Par intérêt</h3>
+                                    <h4>Pour les gourmands</h4>
+                                    <h4>Pour se détendre</h4>
+                                    <h4>Pour les soins</h4>
+                                    <h4>Pour les amateurs de sport</h4>
+                                    <h4>Pour s'amuser</h4>
+                                    <h4>Pour une pendaison de crémaillère</h4>
+                                    <h4>Pour les voyageurs</h4>
+                                    <h4>Pour apprendre</h4>
+                                </div>
+                            </div>
+                            
+                            <div class="aside-droite-categorie">
+                                <div class="plus">
+                                    <h3>Plus</h3>
+                                    <h4>Carte cadeaux</h4>
+                                    <h4>Carte personnalisés</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <!-- Deuxieme Catégorie Test -->
+
+                <div class=" hidden categorie " id="categorie-all-2">
+
+                    <div class="aside-gauche-categorie">
+                        <div>
+                            <a href=""> <h3>Cadeaux </h3> </a>
+                        </div>
+                        <div>
+                            <h3>A Proximité</h3>
+                        </div>
+                        <div>
+                            <h3>Shopping</h3>
+                        </div>
+                        <div>
+                            <h3>Hôtels & Voyages</h3>
+                        </div>
+                        <div>
+                            <h3>Code Promo</h3>
+                        </div>
+                        <div>
+                            <h3>Billeterie</h3>
+                        </div>
+                        <div>
+                            <h3>National</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="aside-centre-categorie">
+                        <div class="titre-cadeaux">
+                            <h2>A proximité</h2>
+                        </div>
+                        <div class="d-flex">
+                            <div class="registre-cadeaux">
+                                <div class="destinataire">
+                                    <h3>Par destinataire</h3>
+                                    <h4>Pour Lui</h4>
+                                </div>
+                                <div class="interet">
+                                    <h3>Par intérêt</h3>
+                                    <h4>Pour les gourmands</h4>
+                                </div>
+                            </div>
+                            <div class="aside-droite-categorie">
+                                <div class="plus">
+                                    <h3>Plus</h3>
+                                    <h4>Carte cadeaux</h4>
+                                    <h4>Carte personnalisés</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Jusque la -->
+
+                <input class="search" type="search" name="search" id="" placeholder="Recherche">
+                <div><ion-icon name="cart" ></ion-icon></div>
+
+                <div>
+                    <svg class="notification" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" />
+                    </svg>
+                </div>
+                 <button class="btn">
+                        Se connecter <span class="fleche-bas">⤵ </span>
+                </button>
+            </div>
+            
+        </nav>
+    </header>
+
+
+
+
+
+    <main>
+                                    <!-- Block Violet -->
+        <!-- <div class="purle-block">
+            <div><p>Le meilleur jour de votre vie</p></div>
+            <div><p>Jusqu'à -20% sur le prix de vente sur des dîners extraodinaires, salons de coiffure et plus!</p></div>
+            <div><p>Expire bientôt! Des exclusions s'appliquent. Détails sur groupon.fr/FAQ</p></div>
+            <div><button>Code PROMO</button></div>
+        </div> -->
+                                    <!-- Titre -->
+        <div class="titre-main">
+            <p><strong>Bonjour,</strong> Faites-vous plaisir dès maintenant.</p>
+        </div>
+                                    <!-- Article journalier -->
+        <div class="all-article">
+                                    <!-- Premier Article -->
+            <div class="article">
+                <div>
+                    <img class="image-article" src="Image/vin.webp" alt="">
+                </div>
+                <div>
+                    <h3>Atelier dégustation autour du vin de 2h ou cours d'oenol...</h3>
+                </div>
+                <div class="lieux-article">
+                    <p>21 Boulevard paul doumer, Reims . 1.2km</p>
+                </div>
+                <div>
+                    <p>5 ⭐⭐⭐⭐⭐ 23avis</p>
+                </div>
+                <div class="prix-reduction">
+                    <p> <span class="prix-barrer">64.90€</span> <span class="des">Dès</span> <span class="prix-vert">51€</span></p>
+                    <p><span class="reduction">Réduction 21%</span></p>
+                </div>
+                <div class="prix-promo">
+                    <p> <span class="prix-violet"> 46,99€</span>  <span class="text-promo">avec le code PROMO</span></p>
+                </div>
+                <div class="rajout-text">
+                    <p>Prodégustation Cours d'oenologie</p>
+                </div>
+                <div>
+                    <p>200 + acheteurs</p>
+                </div>
+            </div>
+                                    <!-- Deuxieme Article -->       
+            <div class="article">
+                <div>
+                    <img class="image-article" src="Image/playboy-magazine.jpg" alt="">
+                </div>
+                <div>
+                    <h3>Stage récupération de 4 points en 2 jours : Stage permi...</h3>
+                </div>
+                <di class="lieux-article">
+                    <p>21 Chaussée Bocquaine, Reims 1.4km</p>
+                </di>
+                <div>
+                    <p>4.5 ⭐⭐⭐⭐⭐</p>
+                </div>
+                <div  class="prix-reduction">
+                    <p> <span class="prix-barrer">64.90€</span> <span class="des">Dès</span> <span class="prix-vert">219,90€</span></p>
+                    <p><span class="reduction">Réduction 17%</span></p>
+                </div>
+                <div class="rajout-text">
+                    <p>Acti-Route</p>
+                </div>
+                <div>
+                    <p>1940 + acheteurs</p>
+                </div>
+            </div>
+                                    <!-- Troisieme Article -->
+            <div class="article">
+                <div>
+                    <img class="image-article" src="Image/sauna.jpg" alt="">
+                </div>
+                <div>
+                    <h3>Bouffée d'adrénaline à You Jump: 1h de saut en famille... </h3>
+                </div>
+                <div>
+                    <p>49 Rue des Blancs Monts, Cormontreuil 5.6km</p>
+                </div>
+                <div>
+                    <p>4.6 ⭐⭐⭐⭐⭐</p>
+                </div>
+                <div class="prix-reduction">
+                    <p> <span class="prix-barrer">23€</span> <span class="des">Dès</span> <span class="prix-vert">14€</span></p>
+                    <p><span class="reduction">Réduction 34%</span></p>
+                </div>
+                <div class="prix-promo">
+                    <p> <span class="prix-violet"> 14,49€</span>  <span class="text-promo">avec le code PROMO</span></p>
+                </div>
+                <div class="rajout-text">
+                    <p>YOU JUMP</p>
+                </div>
+                <div>
+                    <p>vide</p>
+                </div>
+            </div>
+        </div>
+                            <!-- Carousel -->
+        <div class="agencement-carousel">
+            <div class="carousel">
+                <div class="titre-article">
+                    <div>
+                        <h2>🔥Cadeaux de Noël</h2>
+                    </div>
+                </div>
+
+                <div class="d-flex ">
+                    <div class="d-flex ">
+                        <div class="div-article-1">
+                            <div class="div-image">
+                                <img class="image" src="https://img.grouponcdn.com/deal/2aWaUkDjvJCDcFcAgMj39V28NX1Q/2a-870x522/v1/c349x211.webp" alt="">
+                            </div>
+                            <div class="article-titre">
+                                <h3>Jusqu'à 32% de remise sur Spa-Entré à la journée che.. </h3>
+                            </div>
+                            <div class="article-ville">
+                                <p>7 Rue du Loup, Cernay-lès-Reims . 4km</p>
+                            </div>
+                            <div class="article-etoile">
+                                <p>4.8 etoile</p>
+                            </div>
+                            <div class="article-reduction">
+                                <p>80€ Dès 56€ 30% Réduction</p>
+                            </div>
+                            <div class="article-lieux">
+                                <p>Spa City Reims</p>
+                            </div>
+
+                            <div class="article-acheteur">
+                                <p>530 + acheteurs</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div>
+                            <div>
+                                <img src="https://img.grouponcdn.com/deal/Cgrxk2Xpu3Pmx8TdeCBJ1V/47-1200x720/v1/c349x211.webp" alt="">
+                            </div>
+                            <div>
+                                <h3>Jusqu'à 10 calendriers A4 personnalisables par Printerp...</h3>
+                            </div>
+                            <div>
+                                <p>2.9 etoile</p>
+                            </div>
+                            <div>
+                                <p>29,95€€ Dès 4,49€ 85% Réduction</p>
+                            </div>
+                            <div>
+                                <p>3,59€ avec le code PROMO</p>
+                            </div>
+                            <div>
+                                <p>1970 + acheteurs</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex">
+                        <div>
+                            <div>
+                                <img src="https://img.grouponcdn.com/deal/3dYnBYhABjmp5zVKjMrmzjNdLjwA/3d-960x575/v1/c349x211.webp" alt="">
+                            </div>
+                            <div>
+                                <h3>Abonnement IPTV Prenium pour 1, 3, 6, 12 ou 14 mois </h3>
+                            </div>
+                            <div>
+                                <p>4.5 etoile</p>
+                            </div>
+                            <div>
+                                <p>49,99€ Dès 29,99€ 40% Réduction</p>
+                            </div>
+                            <div>
+                                <p>26,99€ avec le codo PROMO</p>
+                            </div>
+                            <div>
+                                <p>Réseau FJA</p>
+                            </div>
+                            <div>
+                                <p>530 + acheteurs</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex">
+                        <div>
+                            <div>
+                                <img src="https://img.grouponcdn.com/deal/3SmndHbJ5xtR4Fbk4mmWKMttwK88/3S-1500x900/v1/c349x211.webp" alt="">
+                            </div>
+                            <div>
+                                <h3>Baie de Somme: 1 nuit en goutte d'O, pdj, et location...</h3>
+                            </div>
+                            <div>
+                                <p>Rue du LieuDieu, Beauchamps .198....</p>
+                            </div>
+                            <div>
+                                <p>4.3 etoile</p>
+                            </div>
+                            <div>
+                                <p>102€ Dès 69€ 32% Réduction</p>
+                            </div>
+                            <div>
+                                <p>Lieu dieu Cabane Sur L'eau</p>
+                            </div>
+                            <div>
+                                <p>50+ achateurs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <button>Afficher tout</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="d-flex footer">
+            <div>
+                <h3>Entreprise</h3>
+                <p>A propos de Groupon</p>
+                <p>Recrutement</p>
+                <p>City Guilde</p>
+                <p>Presse</p>
+            </div>
+            <div>
+                <h3>Travailler avec Groupon</h3>
+                <p>Rejoindre la Marketplace Groupon</p>
+                <p>Faire une campagne Groupon</p>
+                <p>Comment Groupon fonctionne pour les partenaires</p>
+                <p>Affilation</p>
+                <p>Code de conduite Vendeur Groupon</p>
+            </div>
+            <div>
+                <h3>Plus</h3>
+                <p>Politique de confidentalité</p>
+                <p>Service Membre</p>
+                <p>FAQ</p>
+                <p>Code PROMO</p>
+                <p>Signaler un contenu illégal</p>
+                <p>Gestion des Plaintes</p>
+                <p>Le Règlement DSA</p>
+            </div>
+            <div>
+                <div>
+                    <p>Sites Groupon</p>
+                    <select name="" id="">
+                        <option value="france">france</option>
+                    </select>
+                </div>
+
+                <div>
+                    <p>Suivez-nous</p>
+                    <p>Facebook</p>
+                    <p>Twitter</p>
+                </div>
+            </div>
+
+            <div>
+                <div><p>Téléchargez l'application mobile Groupon > </p></div>
+                <div><p>Développez votre clientèle et faites prospérer votre entreprise > </p></div>
+            </div>
+        </div>
+
+        <div>
+            <div><h3>Offres exceptionnelles dans votre région</h3></div>
+            <div>
+                <p>Les deals Groupon offrent un moyen simple d'obtenir des réductions importantes tout en découvrant de nouveaux établissements dans votre ville. Profitez de promo aux alentours sur des restaurants,spa, hôtels, salles de sport, coiffures,
+                esthéticiennes, manucures et plus encore... Prenez inspiration pour vos idées de cadeaux sur Groupon : 
+                trouvez de deals incroyables Black Friday, Cadeaux de la fête des mères, Cadeaux Pour Lui, Cadeaux Pour Elle, Cadeaux Pour Eux, Cadeaux d'anniversaire et cadeaux à prix raisonnables.
+                </p>
+            </div>
+            <div>
+                <p>© 2025 Groupon International Limited. Tous Droits Réservés.</p>
+                <a href="">Conditions générales</a>
+                <a href="">Politique de confidentalité</a>
+                <a href="">Accessibilité</a>
+                <a href="">Cookies</a>
+                <a href="">Plan du site</a>
+            </div>
+        </div>
+
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+</body>
+</html>
